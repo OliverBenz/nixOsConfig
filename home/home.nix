@@ -7,6 +7,7 @@
   home.packages = with pkgs; [
     ripgrep
     fd
+    rustup
     protonmail-desktop
     papirus-icon-theme # app icons in rofi
   ];
