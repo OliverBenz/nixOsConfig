@@ -31,11 +31,6 @@
     # Vim
     ".vim/autoload/plug.vim".source = dotfiles/plug.vim;
     ".vimrc".source = dotfiles/vimrc;
-
-    # Onedrive
-    ".config/onedriveUni/config".source = dotfiles/onedriveUni;
-    ".config/onedrivePersonal/config".source = dotfiles/onedrivePersonal;
-    ".config/onedrive-launcher".source = dotfiles/onedrive-launcher;
   };
 
   # Catppuccin Mocha for GTK apps (blueman, pcmanfm, file dialogs), matching kitty and Zed.

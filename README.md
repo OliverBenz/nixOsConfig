@@ -40,7 +40,6 @@ sudo nixos-rebuild build-vm --flake .#<host>  # try a config in a VM
 - **Brave:** Sync (Settings → Sync → *I have a Sync Code*). Brave ignores the system CA store, so import
   `resources/caddy-root.crt` once: Settings → Privacy and security → Security → Manage certificates →
   Authorities → Import, tick *Trust this certificate for identifying websites*.
-- **OneDrive:** run `onedrive --confdir ~/.config/onedrivePersonal` (and `onedriveUni`) once to authorize.
 - **Wallpaper:** `$mod+Shift+w`, pick one, save. Restored on every login.
 
 ## Home server (PC)
