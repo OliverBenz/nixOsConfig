@@ -31,7 +31,6 @@
         pkgs.stellarium
 
         # Development
-        pkgs.jetbrains.clion
         pkgs.gcc13
 		pkgs.zeal
         pkgs.cmake
